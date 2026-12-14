@@ -1,4 +1,9 @@
-Testes com Ian, a seguir seguem os resultados:
+Integrantes: Esther Souza 
+             Rubens Chagas 
+
+COMO ABRIR A SCENE:
+
+Testes com NPC, a seguir seguem os resultados:
 
 
 
