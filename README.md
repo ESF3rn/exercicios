@@ -11,6 +11,8 @@ Testes com Ian, a seguir seguem os resultados:
 
 
 3. max_tokens alto e baixo: compare o efeito no custo, na latência e na qualidade da fala.
+   O maxtoken menor custa pouco, faz a resposta ser mais instantânea mas ela pode vir incompleta enquanto a resposta com token mais alto
+apesar de demora um pouco mais, mas vem mais completa e com mais qualidade.  
 
-
-4. Falha simulada: teste com uma chave errada e com a internet desligada. O que o jogador vê em cada situação?
+5. Falha simulada: teste com uma chave errada e com a internet desligada. O que o jogador vê em cada situação?
+   
