@@ -1,0 +1,130 @@
+.intent-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(20, 20, 20, 0.85);
+    border-width: 2px;
+    border-radius: 6px;
+    padding-left: 10px;
+    padding-right: 12px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.intent-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 6px;
+    margin-right: 8px;
+}
+
+.intent-label {
+    color: white;
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.intent-neutro {
+    border-color: #2ecc71;
+}
+
+.intent-neutro .intent-dot {
+    background-color: #2ecc71;
+}
+
+.intent-alerta {
+    border-color: #e74c3c;
+}
+
+.intent-alerta .intent-dot {
+    background-color: #e74c3c;
+}
+
+.intent-missao {
+    border-color: #f1c40f;
+}
+
+.intent-missao .intent-dot {
+    background-color: #f1c40f;
+}
+
+.chat-root {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 440px;
+    max-height: 360px;
+    background-color: rgba(20, 20, 20, 0.88);
+    border-radius: 8px;
+    padding: 10px;
+    display: none;
+}
+
+.chat-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.chat-npc-name {
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.chat-end-button {
+    width: 90px;
+    height: 26px;
+}
+
+.chat-scroll {
+    flex-grow: 1;
+    max-height: 210px;
+    margin-bottom: 6px;
+}
+
+.chat-log {
+    flex-direction: column;
+}
+
+.chat-line {
+    color: white;
+    font-size: 13px;
+    white-space: normal;
+    margin-bottom: 4px;
+}
+
+.chat-line-player {
+    color: #7fd0ff;
+}
+
+.chat-line-npc {
+    color: #ffe08a;
+}
+
+.thinking-label {
+    color: #cccccc;
+    font-size: 12px;
+    -unity-font-style: italic;
+    margin-bottom: 4px;
+    display: none;
+}
+
+.chat-input-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.chat-input {
+    flex-grow: 1;
+    margin-right: 6px;
+    height: 34px;
+}
+
+.chat-send-button {
+    width: 75px;
+    height: 34px;
+}

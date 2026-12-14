@@ -1,0 +1,21 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/NpcAI/uiuss.uss?fileID=7433441132597879392&amp;guid=d39ee7eb09c26f3488cf3330531c553e&amp;type=3#uiuss"/>
+    <ui:VisualElement name="intent-badge" class="intent-badge intent-neutro">
+        <ui:VisualElement name="intent-dot" class="intent-dot"/>
+        <ui:Label name="intent-label" text="Intencao: Neutro" class="intent-label"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="chat-root" class="chat-root">
+        <ui:VisualElement name="chat-header" class="chat-header">
+            <ui:Label name="npc-name-label" text="Luan" class="chat-npc-name"/>
+            <ui:Button name="chat-end-button" text="Encerrar" class="chat-end-button"/>
+        </ui:VisualElement>
+        <ui:ScrollView name="chat-scroll" class="chat-scroll">
+            <ui:VisualElement name="chat-log" class="chat-log"/>
+        </ui:ScrollView>
+        <ui:Label name="thinking-label" text="Luan esta pensando..." class="thinking-label"/>
+        <ui:VisualElement name="chat-input-row" class="chat-input-row">
+            <ui:TextField name="chat-input" multiline="false" class="chat-input"/>
+            <ui:Button name="chat-send-button" text="Enviar" class="chat-send-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
