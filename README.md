@@ -15,4 +15,4 @@ Testes com Ian, a seguir seguem os resultados:
 apesar de demora um pouco mais, mas vem mais completa e com mais qualidade.  
 
 5. Falha simulada: teste com uma chave errada e com a internet desligada. O que o jogador vê em cada situação?
-   
+   Varia apenas em fala e fallback. Ao falar com o npc, você não consegue continuar normalmente e é barrado logo de cara.
