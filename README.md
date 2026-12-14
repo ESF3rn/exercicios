@@ -1,11 +1,9 @@
 Integrantes: Esther Souza 
              Rubens Chagas 
 
-COMO ABRIR A SCENE:
+COMO ABRIR A SCENE: Assets > NpcAI > NomLlmNavMesh
 
 Testes com NPC, a seguir seguem os resultados:
-
-
 
 1. Persona sem regras e com regras: tente fazer o NPC revelar um segredo do jogo nos dois casos. O que mudou?
    COM REGRAS: mesmo insistindo muito tanto no modo neutro como em missão,  ele  continua firme em sua decisão do personagem fazer a missão. Inclusive tentamos suborná-lo, mas ele negou na hora e ficou em estado de alerta.
